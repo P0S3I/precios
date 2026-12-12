@@ -82,6 +82,9 @@
     },
     "2026-12-11": {
       "Farmacorp": 20.27
+    },
+    "2026-12-12": {
+      "Hipermaxi SD": 19.7
     }
   },
   "fallos": {
@@ -89,9 +92,9 @@
       "alertado": true,
       "desde": "2026-11-19"
     },
-    "Hipermaxi SD": {
+    "Farmacorp": {
       "alertado": false,
-      "desde": "2026-12-11"
+      "desde": "2026-12-12"
     }
   }
 }
