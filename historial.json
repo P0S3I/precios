@@ -84,6 +84,7 @@
       "Farmacorp": 20.27
     },
     "2026-12-12": {
+      "Farmacorp": 20.27,
       "Hipermaxi SD": 19.7
     }
   },
@@ -91,10 +92,6 @@
     "Farmacia Chavez": {
       "alertado": true,
       "desde": "2026-11-19"
-    },
-    "Farmacorp": {
-      "alertado": false,
-      "desde": "2026-12-12"
     }
   }
 }
